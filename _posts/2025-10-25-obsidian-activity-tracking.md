@@ -2,7 +2,7 @@
 title:  "Track and Visualize Activity in Your PhD Vault" 
 excerpt: "Track and visualize your activity using various plugins and daily notes and keep logs."
 post_date: 2025-10-25
-date: 2025-10-30
+date: 2025-12-17
 author_profile: true
 toc: true
 toc_sticky: true
@@ -45,10 +45,10 @@ Here are some of the ways this vault tracks various activities.
 ### Tracking with a weekly color gradient
 
 ![Preview of a productivity log in an Obsidian PhD vault](/assets/images/posts/2025-10-25-obsidian-phd-vault-preview-productivity-log1.png)
-[Read more here!](){: .btn .btn--success}
+[Read more here!](https://jazsakr.github.io/obsidian/obsidian-heatmap-calender1/){: .btn .btn--success}
 
 <br>
-<br>
+
 
 ### Tracking with duration for color gradient
 
