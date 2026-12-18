@@ -1,6 +1,7 @@
 ---
 title:  "Heatmap-like calender with color gradient and emojis in Obsidian" 
 excerpt: "Set up your heatmap-like calender using a custom weekly color gradient and emojis in your Obsidian vault."
+post_date: 2026-12-17
 date: 2026-12-17
 header:
   teaser: /assets/images/posts/2026-12-17-obsidian-phd-vault-heatmap-calender-wet-lab-thumbnail.png
@@ -36,7 +37,8 @@ colorScheme: {
     intensityScaleEnd: 6, 
 ```
 
-**NOTE**: In my Obsidian vault, my calender is set to start the week on Monday, so the red weekend colors are listed at the end of the color gradient. {: .notice--primary}
+{: .notice--primary}
+**NOTE**: In my Obsidian vault, my calender is set to start the week on Monday, so the red weekend colors are listed at the end of the color gradient.
 
 Now that we know what colors we want for each day of the week, we need to determine the day of the week for each daily note to assign the correct color. The code will get the date from the filename and then the day of the week from this date. The result is an integer from 0-6.
 
@@ -83,7 +85,8 @@ if (hasHoliday) {content = "❎";
 }
 ```
 
-**NOTE**: Only the first matching content will determine the emoji used. For example, if you were sick on a holiday, the holiday emoji will be used (with this code block). Therefore, set the order reflecting priority. {: .notice--primary}
+{: .notice--primary}
+**NOTE**: Only the first matching content will determine the emoji used. For example, if you were sick on a holiday, the holiday emoji will be used (with this code block). Therefore, set the order reflecting priority. 
 
 Since adding content (like an emoji) is separate from the color, both can be added to a day on the calender. Therefore, you can also visualize days like a scenario where it's a day off but you still did some wet lab that day. 
 
@@ -135,6 +138,6 @@ const dailyNotesFolder = "Vault/Daily Note";
 const heatmapColors = ["#FF8800","#CFA22C","#9EBB58","#6ED584","#3DEEB0","#FF0000","#FF0000"];
 ```
 
-You can find examples of the full code with:
+You can find examples of the full code with (click the link):
 
 [colors and emojis](https://github.com/jazsakr/phd_vault/blob/main/Lab/Lab%20logs/Productivity%20log%20(colors%20and%20emojis).md){: .btn .btn--primary} [colors only](https://github.com/jazsakr/phd_vault/blob/main/Lab/Lab%20logs/Productivity%20log%20(colors%20only).md){: .btn .btn--primary} [emojis only](https://github.com/jazsakr/phd_vault/blob/main/Lab/Lab%20logs/Productivity%20log%20(emojis%20only).md){: .btn .btn--primary}
