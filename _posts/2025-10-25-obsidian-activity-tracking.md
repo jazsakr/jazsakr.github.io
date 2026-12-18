@@ -1,13 +1,13 @@
 ---
 title:  "Track and Visualize Activity in Your PhD Vault" 
 excerpt: "Track and visualize your activity using various plugins and daily notes and keep logs."
-date: 2025-10-25
-permalink: /obsidian-phd-vault/activity-tracking/
+post_date: 2025-10-25
+date: 2025-10-30
 author_profile: true
 toc: true
 toc_sticky: true
 header:
-  teaser: /assets/images/pages/obsidian-phd-vault-activity-tracking-thumbnail.png
+  teaser: /assets/images/posts/2025-10-25-obsidian-phd-vault-activity-tracking-thumbnail.png
 categories:
   - obsidian
 tags:
@@ -44,15 +44,18 @@ Here are some of the ways this vault tracks various activities.
 ## Calender Visualizations
 ### Tracking with a weekly color gradient
 
-![Preview of a productivity log in an Obsidian PhD vault](/assets/images/preview/obsidian-phd-vault-preview-productivity-log1.png)
-(explanation coming soon)
+![Preview of a productivity log in an Obsidian PhD vault](/assets/images/posts/2025-10-25-obsidian-phd-vault-preview-productivity-log1.png)
+[Read more here!](){: .btn .btn--success}
+
+<br>
+<br>
 
 ### Tracking with duration for color gradient
 
-![Preview of a productivity log in an Obsidian PhD vault](/assets/images/preview/obsidian-phd-vault-preview-productivity-log2.png)
+![Preview of a productivity log in an Obsidian PhD vault](/assets/images/posts/2025-10-25-obsidian-phd-vault-preview-productivity-log2.png)
 (explanation coming soon)
 
 ### Tracking "check off" activities with icons
 
-![Preview of a productivity log in an Obsidian PhD vault](/assets/images/preview/obsidian-phd-vault-preview-productivity-log3.png)
+![Preview of a productivity log in an Obsidian PhD vault](/assets/images/posts/2025-10-25-obsidian-phd-vault-preview-productivity-log3.png)
 (explanation coming soon)
