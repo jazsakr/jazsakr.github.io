@@ -18,9 +18,8 @@ I wanted a fun way to visualize time distributed across wet lab and dry lab as a
 
 Here is how to use the advanced settings in `heatmap-tracker` with `dataviewjs` to add a color gradient for the weekdays, red color for weekends, and emoji's for various unique days.
 
-**IMPORTANT**: The code was initially written for `HeatmapCalender` [plugin](https://github.com/Richardsl/heatmap-calendar-obsidian) before the switch to `Heatmap Tracker` [plugin](https://github.com/mokkiebear/heatmap-tracker). It is still compatible as of December 2026. Review the `Heatmap Tracker` plugin documentation for more information. 
-
 {: .notice--danger}
+**IMPORTANT**: The code was initially written for `HeatmapCalender` [plugin](https://github.com/Richardsl/heatmap-calendar-obsidian) before the switch to `Heatmap Tracker` [plugin](https://github.com/mokkiebear/heatmap-tracker). It is still compatible as of December 2026. Review the `Heatmap Tracker` plugin documentation for more information. 
 
 # The colors
 
